@@ -155,6 +155,7 @@ class DataTable(Component):
         columns: Column definitions.
         rows: Row data as a list of dicts/ExpandableRows, a `{{ template }}` string, or a DataFrame.
         search: Show a search input above the table.
+        search_placeholder: Placeholder text in the search input.
         paginated: Show pagination controls.
         page_size: Rows per page when paginated.
         on_row_click: Action(s) when a row is clicked. `$event` is the row dict.
