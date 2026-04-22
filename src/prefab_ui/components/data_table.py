@@ -208,6 +208,11 @@ class DataTable(Component):
         description="Row data, `{{ interpolation }}` reference, or DataFrame",
     )
     search: bool = Field(default=False, description="Show search input")
+    search_placeholder: str | Rx = Field(
+        default="Filter...",
+        alias="searchPlaceholder",
+        description="Placeholder text in the search input",
+    )
     paginated: bool = Field(default=False, description="Show pagination controls")
     page_size: int = Field(
         default=10, alias="pageSize", description="Rows per page when paginated"
